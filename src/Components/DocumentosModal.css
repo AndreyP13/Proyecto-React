@@ -1,0 +1,69 @@
+.modal-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0,0,0,0.5);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 1000;
+}
+
+.modal-container {
+  background: white;
+  border-radius: 10px;
+  padding: 20px;
+  width: 80%;
+  max-width: 900px;
+  box-shadow: 0px 4px 10px rgba(0,0,0,0.3);
+}
+
+.modal-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.close-btn {
+  background: none;
+  border: none;
+  font-size: 20px;
+  cursor: pointer;
+}
+
+.filtros {
+  display: flex;
+  justify-content: space-between;
+  margin: 15px 0;
+}
+
+.buscador-docs {
+  flex: 1;
+  margin-left: 10px;
+  padding: 5px;
+}
+
+.tabla-docs {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.tabla-docs th, .tabla-docs td {
+  border: 1px solid #ddd;
+  padding: 8px;
+  text-align: center;
+}
+
+.tabla-docs th {
+  background: #f4f4f4;
+}
+
+.acciones button {
+  margin: 0 5px;
+  cursor: pointer;
+  border: none;
+  background: none;
+  font-size: 16px;
+}

@@ -1,0 +1,52 @@
+.proyectos-container {
+  max-width: 1000px;
+  width: 90%;
+}
+
+.acciones-header {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.buscador-proyectos {
+  padding: 6px;
+  flex: 1;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
+
+.nuevo-proyecto {
+  background: #007bff;
+  border: none;
+  padding: 6px 12px;
+  color: white;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.tabla-proyectos {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 15px;
+}
+
+.tabla-proyectos th, .tabla-proyectos td {
+  border-bottom: 1px solid #ddd;
+  padding: 10px;
+  text-align: left;
+}
+
+.barra-container {
+  background: #f0f0f0;
+  border-radius: 6px;
+  height: 10px;
+  width: 100px;
+  margin-bottom: 5px;
+}
+
+.barra-progreso {
+  background: #28a745;
+  height: 10px;
+  border-radius: 6px;
+}

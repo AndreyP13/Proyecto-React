@@ -1,0 +1,91 @@
+/* Container padre para aislar todo */
+.tiempo-container {
+  font-family: Arial, sans-serif;
+}
+
+/* Fondo */
+.tiempo-container .tiempo-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.5);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 1100;
+}
+
+/* Caja modal */
+.tiempo-container .tiempo-content {
+  background: white;
+  padding: 20px;
+  border-radius: 10px;
+  width: 80%;
+  max-width: 900px;
+  box-shadow: 0px 5px 15px rgba(0,0,0,0.3);
+  position: relative;
+}
+
+/* Botón cerrar */
+.tiempo-container .tiempo-cerrar {
+  position: absolute;
+  top: 10px;
+  right: 15px;
+  border: none;
+  background: transparent;
+  font-size: 1.5rem;
+  cursor: pointer;
+}
+
+/* Filtros */
+.tiempo-container .tiempo-filtros {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 15px;
+}
+
+/* Barra buscar + botón */
+.tiempo-container .tiempo-barra {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 15px;
+}
+
+.tiempo-container .tiempo-buscar {
+  flex: 1;
+  padding: 5px;
+}
+
+.tiempo-container .tiempo-agregar {
+  padding: 6px 12px;
+  background: #007bff;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+/* Tabla */
+.tiempo-container .tiempo-tabla {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 15px;
+}
+
+.tiempo-container .tiempo-tabla th,
+.tiempo-container .tiempo-tabla td {
+  border: 1px solid #ddd;
+  padding: 8px;
+  text-align: center;
+}
+
+.tiempo-container .tiempo-tabla th {
+  background: #f4f4f4;
+}
+
+/* Footer */
+.tiempo-container .tiempo-footer {
+  margin-top: 10px;
+  font-size: 0.9rem;
+  color: #555;
+}

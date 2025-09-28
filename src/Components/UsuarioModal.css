@@ -1,0 +1,68 @@
+.usuarios-container {
+  padding: 1.5rem;
+  background: #fff;
+  border-radius: 12px;
+  max-width: 950px;
+  margin: auto;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.usuarios-container h2 {
+  font-size: 1.6rem;
+  margin-bottom: 1.2rem;
+  font-weight: 600;
+}
+
+.usuarios-header {
+  display: flex;
+  gap: 1rem;
+  margin-bottom: 1.2rem;
+  flex-wrap: wrap;
+}
+
+.usuarios-header input {
+  flex: 1;
+  min-width: 200px;
+  padding: 6px 10px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+}
+
+.usuarios-header button {
+  background: #2563eb;
+  color: white;
+  border: none;
+  padding: 6px 14px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+.usuarios-header button:hover {
+  background: #1e40af;
+}
+
+.usuarios-header select {
+  padding: 6px 10px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+}
+
+.usuarios-tabla {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.usuarios-tabla th {
+  background: #2563eb;
+  color: white;
+  padding: 10px;
+  text-align: left;
+}
+
+.usuarios-tabla td {
+  padding: 10px;
+  border-bottom: 1px solid #eee;
+}
+
+.usuarios-tabla tr:hover {
+  background: #f9fafb;
+}

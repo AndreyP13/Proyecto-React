@@ -1,0 +1,109 @@
+.overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0,0,0,0.5);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* ===== Contenedor principal del modal ===== */
+.reportes-container {
+  background: #fff;
+  border-radius: 10px;
+  padding: 20px;
+  width: 650px;
+  max-height: 90vh;
+  overflow-y: auto;
+  color: #000; /* 🔹 asegura texto negro por defecto */
+}
+
+/* ===== Header ===== */
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+/* ===== Tabs ===== */
+.tabs {
+  display: flex;
+  gap: 10px;
+  margin: 15px 0;
+  border-bottom: 1px solid #ddd;
+}
+
+.tab {
+  background: none;
+  border: none;
+  padding: 8px 12px;
+  cursor: pointer;
+  font-weight: 500;
+  color: #555;
+}
+
+.tab.activo {
+  border-bottom: 2px solid #007bff;
+  color: #007bff;
+}
+
+/* ===== Acciones superiores (botones grises) ===== */
+.acciones-superior {
+  display: flex;
+  gap: 10px;
+  margin: 10px 0 20px;
+}
+
+.btn-secundario {
+  background: #f1f1f1;
+  border: none;
+  padding: 8px 12px;
+  border-radius: 6px;
+  cursor: pointer;
+  color: #333;
+}
+
+/* ===== Contenido ===== */
+.contenido {
+  min-height: 120px;
+  padding: 10px;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  background: #fff;
+  color: #000; /* 🔹 evita que salga en blanco */
+}
+
+/* ===== Acciones inferiores (botones principales) ===== */
+.acciones-inferior {
+  display: flex;
+  justify-content: flex-end;
+  gap: 10px;
+  margin-top: 20px;
+}
+
+.btn-azul {
+  background: #007bff;
+  color: #fff;
+  border: none;
+  padding: 10px 16px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.btn-verde {
+  background: #28a745;
+  color: #fff;
+  border: none;
+  padding: 10px 16px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.btn-gris {
+  background: #e0e0e0;
+  color: #333;
+  border: none;
+  padding: 10px 16px;
+  border-radius: 6px;
+  cursor: pointer;
+}
